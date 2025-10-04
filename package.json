@@ -1,0 +1,17 @@
+{
+  "name": "pdf-redaction-api",
+  "version": "1.0.0",
+  "description": "Node.js API for PDF redaction using a Python subprocess.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["pdf", "redaction", "api", "nodejs", "python"],
+  "author": "SHIROI",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
